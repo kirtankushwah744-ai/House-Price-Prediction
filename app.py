@@ -404,3 +404,13 @@ st.markdown("""
     HomeWise · House Price Prediction · Built with Python, Streamlit and Machine Learning
 </div>
 """, unsafe_allow_html=True)
+st.markdown("---")
+st.markdown("---")
+st.markdown("### 👨‍💻 Project Team")
+
+st.markdown("""
+- Goutam Patidar
+- Kirtan Kushwah
+- Gaurav Katkar
+- Jatin Jaiswal
+""")
